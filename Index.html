@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="calculator">
+      <button
+        class="theme-toggle"
+        id="themeToggle"
+        type="button"
+        aria-pressed="false"
+      >
+        Switch to light mode
+      </button>
+      <div class="display" id="display" aria-live="polite">0</div>
+
+      <div class="buttons">
+        <button class="btn clear" type="button" data-value="C">C</button>
+        <button class="btn operator" type="button" data-value="/">÷</button>
+        <button class="btn operator" type="button" data-value="*">×</button>
+        <button class="btn operator" type="button" data-value="-">−</button>
+
+        <button class="btn number" type="button" data-value="7">7</button>
+        <button class="btn number" type="button" data-value="8">8</button>
+        <button class="btn number" type="button" data-value="9">9</button>
+        <button class="btn operator" type="button" data-value="+">+</button>
+
+        <button class="btn number" type="button" data-value="4">4</button>
+        <button class="btn number" type="button" data-value="5">5</button>
+        <button class="btn number" type="button" data-value="6">6</button>
+        <button class="btn equals" type="button" data-value="=">=</button>
+
+        <button class="btn number" type="button" data-value="1">1</button>
+        <button class="btn number" type="button" data-value="2">2</button>
+        <button class="btn number" type="button" data-value="3">3</button>
+        <button class="btn number" type="button" data-value=".">.</button>
+
+        <button class="btn zero" type="button" data-value="0">0</button>
+      </div>
+      <section class="history" aria-labelledby="historyTitle">
+        <div class="history-header">
+          <h2 id="historyTitle">History</h2>
+          <button class="history-clear" id="clearHistory" type="button">
+            Clear
+          </button>
+        </div>
+        <ul id="historyList" aria-live="polite"></ul>
+        <p class="history-empty" id="historyEmpty">No calculations yet.</p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
